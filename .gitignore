@@ -1,0 +1,7 @@
+# OS / Dropbox
+Thumbs.db
+desktop.ini
+~$*
+
+# Office temp
+*.tmp
